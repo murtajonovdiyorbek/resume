@@ -1,0 +1,219 @@
+[
+  {
+    "model": "resume_app.personalinfo",
+    "pk": 1,
+    "fields": {
+      "name": "Diyorbek Muratjonov",
+      "title": "Backend Developer",
+      "email": "muratjanovdiyor@gmail.com",
+      "phone": "+996 550 240 777",
+      "location": "Uch-Qorgon village, Kadamjay district, Batken region, Kyrgyzstan",
+      "github": "https://github.com/murtajonovdiyorbek",
+      "linkedin": "",
+      "about": "My name is Diyorbek Muratjonov. I was born on November 1, 2008, in Uch-Qorgon village, Kadamjay district, Batken region, Kyrgyzstan. From an early age, I have been highly interested in mathematics, which helped me develop strong logical thinking and problem-solving skills. I have participated in several mathematics olympiads. Currently, I am studying Backend Development at Najot Ta'lim in Fergana and have also studied Frontend Development online at Okurmen Academy in Bishkek. My future goal is to work in large IT companies and contribute to real-world projects as a professional backend developer."
+    }
+  },
+  {
+    "model": "resume_app.education",
+    "pk": 1,
+    "fields": {
+      "institution": "Najot Ta'lim",
+      "field": "Backend Development",
+      "degree": "Certificate",
+      "location": "Fergana, Uzbekistan",
+      "start_year": "2024",
+      "end_year": "May 2025",
+      "description": "Intensive Backend Development course covering Python, Django, DRF, PostgreSQL, and REST API development.",
+      "order": 1
+    }
+  },
+  {
+    "model": "resume_app.education",
+    "pk": 2,
+    "fields": {
+      "institution": "Okurmen Academy",
+      "field": "Frontend Development",
+      "degree": "Certificate",
+      "location": "Bishkek, Kyrgyzstan (Online)",
+      "start_year": "2024",
+      "end_year": "Present",
+      "description": "Online Frontend Development course covering HTML, CSS, JavaScript and modern UI development.",
+      "order": 2
+    }
+  },
+  {
+    "model": "resume_app.skillcategory",
+    "pk": 1,
+    "fields": {
+      "name": "Backend",
+      "icon": "⚙️",
+      "order": 1
+    }
+  },
+  {
+    "model": "resume_app.skillcategory",
+    "pk": 2,
+    "fields": {
+      "name": "Frontend",
+      "icon": "🎨",
+      "order": 2
+    }
+  },
+  {
+    "model": "resume_app.skillcategory",
+    "pk": 3,
+    "fields": {
+      "name": "Database & Tools",
+      "icon": "🛠️",
+      "order": 3
+    }
+  },
+  {
+    "model": "resume_app.skill",
+    "pk": 1,
+    "fields": {"category": 1, "name": "Python", "level": 80, "order": 1}
+  },
+  {
+    "model": "resume_app.skill",
+    "pk": 2,
+    "fields": {"category": 1, "name": "Django", "level": 75, "order": 2}
+  },
+  {
+    "model": "resume_app.skill",
+    "pk": 3,
+    "fields": {"category": 1, "name": "Django REST Framework", "level": 70, "order": 3}
+  },
+  {
+    "model": "resume_app.skill",
+    "pk": 4,
+    "fields": {"category": 1, "name": "Node.js", "level": 55, "order": 4}
+  },
+  {
+    "model": "resume_app.skill",
+    "pk": 5,
+    "fields": {"category": 2, "name": "HTML & CSS", "level": 80, "order": 1}
+  },
+  {
+    "model": "resume_app.skill",
+    "pk": 6,
+    "fields": {"category": 2, "name": "JavaScript", "level": 65, "order": 2}
+  },
+  {
+    "model": "resume_app.skill",
+    "pk": 7,
+    "fields": {"category": 3, "name": "PostgreSQL", "level": 70, "order": 1}
+  },
+  {
+    "model": "resume_app.skill",
+    "pk": 8,
+    "fields": {"category": 3, "name": "Git & GitHub", "level": 75, "order": 2}
+  },
+  {
+    "model": "resume_app.skill",
+    "pk": 9,
+    "fields": {"category": 3, "name": "Telegram Bot API", "level": 85, "order": 3}
+  },
+  {
+    "model": "resume_app.project",
+    "pk": 1,
+    "fields": {
+      "name": "SMM Bot",
+      "description": "A Telegram bot designed to help with Social Media Marketing tasks, automating content management and scheduling.",
+      "project_type": "bot",
+      "technologies": "Python, python-telegram-bot, PostgreSQL",
+      "github_url": "https://github.com/murtajonovdiyorbek/top_smm",
+      "live_url": "",
+      "order": 1
+    }
+  },
+  {
+    "model": "resume_app.project",
+    "pk": 2,
+    "fields": {
+      "name": "Instagram Media Downloader Bot",
+      "description": "A Telegram bot that allows users to download photos and videos from Instagram by simply sending a post URL.",
+      "project_type": "bot",
+      "technologies": "Python, python-telegram-bot, instaloader",
+      "github_url": "https://github.com/murtajonovdiyorbek/save.insta",
+      "live_url": "",
+      "order": 2
+    }
+  },
+  {
+    "model": "resume_app.project",
+    "pk": 3,
+    "fields": {
+      "name": "Kino Bot",
+      "description": "A Telegram movie bot that allows users to search and watch movies directly through Telegram.",
+      "project_type": "bot",
+      "technologies": "Python, python-telegram-bot, Django",
+      "github_url": "https://github.com/murtajonovdiyorbek/kinobot",
+      "live_url": "",
+      "order": 3
+    }
+  },
+  {
+    "model": "resume_app.project",
+    "pk": 4,
+    "fields": {
+      "name": "Tic-Tac-Toe Bot",
+      "description": "An interactive X/O (Tic-Tac-Toe) game bot for Telegram with inline keyboard support, allowing users to play against each other or a bot.",
+      "project_type": "bot",
+      "technologies": "Python, python-telegram-bot",
+      "github_url": "https://github.com/murtajonovdiyorbek/xo",
+      "live_url": "",
+      "order": 4
+    }
+  },
+  {
+    "model": "resume_app.project",
+    "pk": 5,
+    "fields": {
+      "name": "Apple Store Website",
+      "description": "A fully functional e-commerce website for Apple products with product listing, filtering, and a clean modern UI.",
+      "project_type": "web",
+      "technologies": "Django, HTML, CSS, JavaScript, PostgreSQL",
+      "github_url": "",
+      "live_url": "",
+      "order": 5
+    }
+  },
+  {
+    "model": "resume_app.project",
+    "pk": 6,
+    "fields": {
+      "name": "Burger Shop Website",
+      "description": "An online food ordering website for a burger restaurant with menu display, cart functionality, and order management.",
+      "project_type": "web",
+      "technologies": "Django, HTML, CSS, JavaScript, PostgreSQL",
+      "github_url": "https://github.com/murtajonovdiyorbek/burger",
+      "live_url": "",
+      "order": 6
+    }
+  },
+  {
+    "model": "resume_app.language",
+    "pk": 1,
+    "fields": {"name": "Uzbek", "level": "Native", "percentage": 100, "order": 1}
+  },
+  {
+    "model": "resume_app.language",
+    "pk": 2,
+    "fields": {"name": "Kyrgyz", "level": "Native", "percentage": 100, "order": 2}
+  },
+  {
+    "model": "resume_app.language",
+    "pk": 3,
+    "fields": {"name": "Tajik", "level": "Advanced", "percentage": 80, "order": 3}
+  },
+  {
+    "model": "resume_app.language",
+    "pk": 4,
+    "fields": {"name": "Russian", "level": "Intermediate", "percentage": 50, "order": 4}
+  },
+  {
+    "model": "resume_app.language",
+    "pk": 5,
+    "fields": {"name": "English", "level": "Beginner", "percentage": 25, "order": 5}
+  }
+]
